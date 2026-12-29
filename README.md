@@ -1,7 +1,9 @@
-# Uyghur Maqal-Temsilliri
+# Uyghur Xelq Maqal-Temsilliri
 
-Uyghur Proverbs · ئۇيغۇر ماقال-تەمسىللىرى
+Uyghur Proverbs · ئۇيغۇر خەلق ماقال-تەمسىللىرى
 
-A small searchable collection of Uyghur proverbs in Arabic script and Latin script, with short meanings in Uyghur and English.
+A searchable collection of more than 2,000 Uyghur proverbs in Arabic script and Latin script, with short meanings in Uyghur and English.
 
-This is a test version. The meanings are drafts made with AI and are not checked yet.
+Website: https://mirshat-r.github.io/uyghur-proverbs/
+
+The meanings were written with the help of AI, and most of them have not been checked yet. If you see a mistake, please [tell us](https://github.com/Mirshat-R/uyghur-proverbs/issues).
