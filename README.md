@@ -6,4 +6,4 @@ A searchable collection of more than 2,000 Uyghur proverbs in Arabic script and 
 
 Website: https://mirshat-r.github.io/uyghur-proverbs/
 
-The meanings were written with the help of AI.
+The meanings were written with the help of AI, and most of them have not been checked yet.
